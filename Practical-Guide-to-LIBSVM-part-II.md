@@ -1,6 +1,6 @@
 ## 4. Visualization
 
-We need to make decision : gather more data, bias compensation, feature selection/generation
+Decision : gather more data, bias compensation, feature selection/generation??
 
 Watch data distribution of cross validation with tSNE
 
