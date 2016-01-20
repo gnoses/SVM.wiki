@@ -45,4 +45,45 @@ Find optimal c value by iterative process
 
 Final full code.
 
-jkjkl
+	from svmutil import *
+	from pylab import *
+	from tsne import *
+	import numpy as Math
+	import matplotlib.pyplot as plt
+	import matplotlib.cm as cm
+	from common import * 
+
+	def ParameterTunning(start, end, add, mult):
+		accuracy = []
+		c = start    
+		while c < end:                
+			param = '-c ' + str(c) + ' -v 5 -h 0 -q'
+			print('#' + str(c) + ' ' + param),
+			m = svm_train(y, x, param)
+			print(' : ' + str(m))        
+			accuracy += [[c,m],]
+			c = c * mult + add
+
+		print accuracy
+		
+	if __name__ == "__main__":
+		y, x = svm_read_problem('sl_data.dat')
+		y2, x2 = svm_read_problem('data2')
+		#Debug(x)
+		#Debug(x2)
+		x = x + x2
+		y = y + y2
+		#Debug(x)
+		#Debug(y)
+
+		print ('Data size : ' + str(len(x)) + ' ea')
+		#m = svm_train(y, x, '-c 100 -t 0')
+
+		ParameterTunning(1000,10000,100,1)
+
+		#print(m)
+		#p_label, p_acc, p_val = svm_predict(y, x, m)
+		#p_label, p_acc, p_val = svm_predict(y2, x2, m)
+
+		print 'Finished'
+
