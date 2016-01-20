@@ -1,12 +1,12 @@
-@Practical guide LIVSVM
+# Practical guide LIVSVM
 
-@@1. Install
+## 1. Install
 
 Download python package http://www.csie.ntu.edu.tw/~cjlin/cgi-bin/libsvm.cgi?+http://www.csie.ntu.edu.tw/~cjlin/libsvm+zip
 
 Unzip specific folder & create main.py for usage
 
-@2. Basic
+## 2. Basic
 
 Load svm data
 
