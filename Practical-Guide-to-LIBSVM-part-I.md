@@ -28,7 +28,7 @@ SVM needs parameter tunning for higher accuracy
 
 K-fold cross validation helps to find proper parameter, with '-v k' option.
 
-But -v optional training mode doesn't return train model.
+But -v optional training mode doesn't return trained model.
 
 Find optimal c value by iterative process 
 
